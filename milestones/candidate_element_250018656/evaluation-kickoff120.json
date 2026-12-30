@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-12-30T11:33:04+00:00",
+  "physics": "RocketSim v3",
+  "checkpoint": "milestones\\1_beat_element\\checkpoint",
+  "opponent": "element",
+  "games": [
+    {
+      "seed": 2027,
+      "side": "Blue",
+      "ours": 1,
+      "opponent": 15,
+      "opponent_scripted_kickoff_ticks": 3331,
+      "our_touches": 68
+    },
+    {
+      "seed": 2028,
+      "side": "Blue",
+      "ours": 0,
+      "opponent": 15,
+      "opponent_scripted_kickoff_ticks": 3144,
+      "our_touches": 83
+    },
+    {
+      "seed": 2029,
+      "side": "Blue",
+      "ours": 0,
+      "opponent": 15,
+      "opponent_scripted_kickoff_ticks": 3136,
+      "our_touches": 72
+    },
+    {
+      "seed": 2030,
+      "side": "Blue",
+      "ours": 0,
+      "opponent": 15,
+      "opponent_scripted_kickoff_ticks": 3120,
+      "our_touches": 85
+    },
+    {
+      "seed": 2031,
+      "side": "Blue",
+      "ours": 0,
+      "opponent": 15,
+      "opponent_scripted_kickoff_ticks": 3128,
+      "our_touches": 85
+    },
+    {
+      "seed": 2032,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 16,
+      "opponent_scripted_kickoff_ticks": 3510,
+      "our_touches": 86
+    },
+    {
+      "seed": 2033,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 16,
+      "opponent_scripted_kickoff_ticks": 3518,
+      "our_touches": 86
+    },
+    {
+      "seed": 2034,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 14,
+      "opponent_scripted_kickoff_ticks": 3120,
+      "our_touches": 127
+    },
+    {
+      "seed": 2035,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 14,
+      "opponent_scripted_kickoff_ticks": 3112,
+      "our_touches": 96
+    },
+    {
+      "seed": 2036,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 16,
+      "opponent_scripted_kickoff_ticks": 3510,
+      "our_touches": 66
+    }
+  ],
+  "wins": 0,
+  "win_rate": 0.0,
+  "goal_differential": -145,
+  "beaten": false
+}

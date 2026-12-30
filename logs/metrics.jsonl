@@ -1,0 +1,11 @@
+
+{"phase":"v3_smoke","timestamp":"2026-12-29","physics":"RocketSim v3 Rust 0.4.3","ticks":1200,"cars":2,"finite_state":true,"blue_distance_uu":6151.1,"event_bits":0}
+{"phase":"training_smoke","timestamp":"2026-12-29","physics":"RocketSim v3 Rust 0.4.3","steps":4832,"overall_sps":8191.0156,"observation_size":76,"action_count":47,"nan_count":0,"checkpoint":"GigaLearnCPP-Leak/checkpoints/4832","note":"Shared head present in this first smoke; will remove for strict two-layer run."}
+{"phase":"training_smoke_strict","timestamp":"2026-12-29","physics":"RocketSim v3 Rust 0.4.3","steps":4832,"overall_sps":9665.5264,"observation_size":76,"action_count":47,"nan_count":0,"policy_layers":[128,128],"critic_layers":[128,128],"shared_head":false,"checkpoint":"GigaLearnCPP-Leak/checkpoints_v3_tiny/4832"}
+{"phase":"bot_sanity","timestamp":"2026-12-29","physics":"RocketSim v3 Rust 0.4.3","seconds":300,"blue":"Element","orange":"Necto","score":[5,12],"touches":[220,180],"boost_use":[1343,818],"jump_actions":[227,515],"drive_actions":[4179,3740],"nonfinite_states":0}
+{"phase":"training_block","timestamp":"2026-12-29","physics":"RocketSim v3 Rust 0.4.3","steps":1041248,"last_overall_sps":107217.9766,"nan_count":0,"checkpoint":"GigaLearnCPP-Leak/checkpoints_v3_tiny/1041248","element_blue_score":[0,28],"element_seed":123}
+{"phase":"training_block","timestamp":"2026-12-29","steps":10008032,"last_overall_sps":117105.0781,"nan_count":0,"checkpoint":"GigaLearnCPP-Leak/checkpoints_v3_tiny/10008032","element_seed":123,"element_score":[0,17],"our_touches":0}
+{"phase":"evaluation","steps":30042976,"opponent":"Element","seconds":300,"blue_score":[2,15],"orange_score":[2,16],"our_touches":[23,20],"beaten":false}
+{"phase": "evaluation", "steps": 250018656, "opponent": "Element", "wins": 10, "goal_differential": 46, "beaten": true, "report": "milestones/1_beat_element/evaluation.json"}
+{"phase": "evaluation", "opponent": "Element", "beaten": false, "steps": 250018656, "wins": 0, "goal_differential": -145, "kickoff_hz": 120}
+{"phase": "evaluation", "opponent": "Element", "beaten": false, "steps": 273026656, "wins": 0, "goal_differential": -90, "kickoff_hz": 120}

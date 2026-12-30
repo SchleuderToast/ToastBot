@@ -1,0 +1,46 @@
+[workspace]
+package.version = "0.4.3"
+package.edition = "2024"
+package.rust-version = "1.95"
+package.documentation = "https://docs.rs/rocketsim"
+package.repository = "https://github.com/ZealanL/RocketSim"
+package.license = "MIT"
+package.keywords = ["physics", "rocket-league", "simulation"]
+package.categories = ["game-development", "simulation"]
+resolver = "3"
+members = [
+  "rocketsim",
+  "v3_bridge",
+]
+# Build the Python bindings and RLBot adapter only when selected or checking the whole workspace.
+default-members = [
+  "rocketsim",
+]
+
+[workspace.dependencies]
+glam = { version = "0.34", features = ["debug-glam-assert"] }
+rustc-hash = "2.1.2"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+debug = true
+lto = true
+panic = "abort"
+codegen-units = 1
+
+[profile.test]
+opt-level = 0
+debug = true
+
+[profile.dist]
+inherits = "release"
+debug = false
+strip = "symbols"
+
+[profile.python-dist]
+inherits = "release"
+panic = "unwind"
+debug = false
+strip = "symbols"

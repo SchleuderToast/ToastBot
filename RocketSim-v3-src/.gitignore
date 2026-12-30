@@ -1,0 +1,16 @@
+/target
+/dist
+__pycache__/
+
+/collision_meshes
+planus_flat.rs
+*.data*
+*.svg
+/.idea
+heaptrack*
+*.blend
+
+# Anything starting with 3 underscores
+___*
+*.blend1
+*.cmf

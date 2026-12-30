@@ -1,0 +1,82 @@
+{
+  "created_at": "2026-12-30T11:31:17+00:00",
+  "physics": "RocketSim v3",
+  "checkpoint": "C:\\Users\\tnt\\Documents\\Agent\\GigaLearnCPP-Leak\\checkpoints_v3_tiny\\256018912",
+  "opponent": "necto",
+  "games": [
+    {
+      "seed": 2027,
+      "side": "Blue",
+      "ours": 5,
+      "opponent": 14,
+      "our_touches": 205
+    },
+    {
+      "seed": 2028,
+      "side": "Blue",
+      "ours": 6,
+      "opponent": 13,
+      "our_touches": 171
+    },
+    {
+      "seed": 2029,
+      "side": "Blue",
+      "ours": 5,
+      "opponent": 12,
+      "our_touches": 200
+    },
+    {
+      "seed": 2030,
+      "side": "Blue",
+      "ours": 2,
+      "opponent": 9,
+      "our_touches": 256
+    },
+    {
+      "seed": 2031,
+      "side": "Blue",
+      "ours": 4,
+      "opponent": 14,
+      "our_touches": 192
+    },
+    {
+      "seed": 2032,
+      "side": "Orange",
+      "ours": 2,
+      "opponent": 12,
+      "our_touches": 203
+    },
+    {
+      "seed": 2033,
+      "side": "Orange",
+      "ours": 2,
+      "opponent": 16,
+      "our_touches": 147
+    },
+    {
+      "seed": 2034,
+      "side": "Orange",
+      "ours": 6,
+      "opponent": 14,
+      "our_touches": 133
+    },
+    {
+      "seed": 2035,
+      "side": "Orange",
+      "ours": 2,
+      "opponent": 15,
+      "our_touches": 151
+    },
+    {
+      "seed": 2036,
+      "side": "Orange",
+      "ours": 4,
+      "opponent": 13,
+      "our_touches": 147
+    }
+  ],
+  "wins": 0,
+  "win_rate": 0.0,
+  "goal_differential": -94,
+  "beaten": false
+}

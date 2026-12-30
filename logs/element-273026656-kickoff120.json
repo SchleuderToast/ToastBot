@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-12-30T11:34:23+00:00",
+  "physics": "RocketSim v3",
+  "checkpoint": "C:\\Users\\tnt\\Documents\\Agent\\GigaLearnCPP-Leak\\checkpoints_v3_tiny\\273026656",
+  "opponent": "element",
+  "games": [
+    {
+      "seed": 2027,
+      "side": "Blue",
+      "ours": 1,
+      "opponent": 8,
+      "opponent_scripted_kickoff_ticks": 1942,
+      "our_touches": 264
+    },
+    {
+      "seed": 2028,
+      "side": "Blue",
+      "ours": 1,
+      "opponent": 10,
+      "opponent_scripted_kickoff_ticks": 2348,
+      "our_touches": 239
+    },
+    {
+      "seed": 2029,
+      "side": "Blue",
+      "ours": 1,
+      "opponent": 9,
+      "opponent_scripted_kickoff_ticks": 2153,
+      "our_touches": 263
+    },
+    {
+      "seed": 2030,
+      "side": "Blue",
+      "ours": 1,
+      "opponent": 8,
+      "opponent_scripted_kickoff_ticks": 1950,
+      "our_touches": 271
+    },
+    {
+      "seed": 2031,
+      "side": "Blue",
+      "ours": 1,
+      "opponent": 7,
+      "opponent_scripted_kickoff_ticks": 1763,
+      "our_touches": 316
+    },
+    {
+      "seed": 2032,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 12,
+      "opponent_scripted_kickoff_ticks": 2730,
+      "our_touches": 122
+    },
+    {
+      "seed": 2033,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 11,
+      "opponent_scripted_kickoff_ticks": 2543,
+      "our_touches": 124
+    },
+    {
+      "seed": 2034,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 10,
+      "opponent_scripted_kickoff_ticks": 2340,
+      "our_touches": 147
+    },
+    {
+      "seed": 2035,
+      "side": "Orange",
+      "ours": 1,
+      "opponent": 11,
+      "opponent_scripted_kickoff_ticks": 2519,
+      "our_touches": 161
+    },
+    {
+      "seed": 2036,
+      "side": "Orange",
+      "ours": 0,
+      "opponent": 13,
+      "opponent_scripted_kickoff_ticks": 2730,
+      "our_touches": 103
+    }
+  ],
+  "wins": 0,
+  "win_rate": 0.0,
+  "goal_differential": -90,
+  "beaten": false
+}
